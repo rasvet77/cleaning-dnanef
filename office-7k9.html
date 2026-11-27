@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Админ-панель — Нежно</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="admin.css"></head>
+<body class="admin-body">
+<header class="admin-top"><a class="brand" href="index.html">✦ нежно<span>.</span></a><span>Панель управления</span><a href="index.html">← На сайт</a></header>
+<main class="admin-wrap">
+  <section id="loginPanel" class="login-card"><div class="admin-symbol">✦</div><h1>С возвращением</h1><p>Войдите, чтобы посмотреть заявки клиентов.</p><form id="loginForm"><label>Логин<input id="login" autocomplete="username" required value="admin"></label><label>Пароль<input id="password" type="password" autocomplete="current-password" required placeholder="Введите пароль"></label><button class="btn primary full">Войти в админку ↗</button><div id="loginError" class="error"></div></form><small>Демо-доступ: admin / clean123</small></section>
+  <section id="dashboard" hidden>
+    <div class="dash-heading"><div><div class="eyebrow">Рабочее пространство</div><h1>Заявки клиентов</h1><p>Здесь собраны все заявки, отправленные с сайта в этом браузере.</p></div><button id="logout" class="outline-btn">Выйти</button></div>
+    <div class="metric-row"><div class="metric"><span>Всего заявок</span><b id="totalCount">0</b></div><div class="metric"><span>Новые</span><b id="newCount">0</b></div><div class="metric"><span>В работе</span><b id="workCount">0</b></div></div>
+    <div class="toolbar"><input id="searchInput" placeholder="Поиск по имени или телефону…"><select id="statusFilter"><option value="Все">Все статусы</option><option>Новая</option><option>В работе</option><option>Завершена</option></select><button id="exportBtn" class="outline-btn">↓ Экспорт CSV</button></div>
+    <div id="requestsList" class="requests-list"></div>
+  </section>
+</main><script src="admin.js"></script></body></html>
